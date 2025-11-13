@@ -5,6 +5,7 @@ export type ImagePlaceholder = {
   description: string;
   imageUrl: string;
   imageHint: string;
+  category: 'Web' | 'Branding' | 'Apps';
 };
 
 export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;

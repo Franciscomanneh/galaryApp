@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "web1",
+      "description": "Clean and modern website design for a tech startup.",
+      "imageUrl": "https://images.unsplash.com/photo-1547658719-da2b51169166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWIlMjBkZXNpZ258ZW58MHx8fHwxNzYyOTc5MDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web design",
+      "category": "Web"
+    },
+    {
+      "id": "branding1",
+      "description": "Comprehensive branding package for a coffee shop, including logo and packaging.",
+      "imageUrl": "https://images.unsplash.com/photo-1759269340432-ad7487eecde8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxicmFuZGluZyUyMGxvZ298ZW58MHx8fHwxNzYzMDQzMjM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "branding logo",
+      "category": "Branding"
+    },
+    {
+      "id": "app1",
+      "description": "User interface design for a new mobile fitness application.",
+      "imageUrl": "https://images.unsplash.com/photo-1654764450223-08d4e8a297ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXBwJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2MzAyNzkzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app interface",
+      "category": "Apps"
+    },
+    {
+      "id": "web2",
+      "description": "E-commerce platform with a focus on user experience and product photography.",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDB8fHx8MTc2MzAzNDEwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce website",
+      "category": "Web"
+    },
+    {
+      "id": "branding2",
+      "description": "Vibrant and playful brand identity for a children's toy company.",
+      "imageUrl": "https://images.unsplash.com/photo-1600897032789-c615ab1b384e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMGJyYW5kaW5nfGVufDB8fHx8MTc2MzA0MzIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful branding",
+      "category": "Branding"
+    },
+    {
+      "id": "app2",
+      "description": "Dashboard design for a data analytics app, focusing on clarity and information hierarchy.",
+      "imageUrl": "https://images.unsplash.com/photo-1666014206211-76f4db0ab76c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NjI5OTYyMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard ui",
+      "category": "Apps"
+    },
+    {
+      "id": "web3",
+      "description": "Portfolio website for a professional photographer, designed to be minimal and elegant.",
+      "imageUrl": "https://images.unsplash.com/photo-1727075571505-fc81ef7da903?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaW5pbWFsaXN0JTIwcG9ydGZvbGlvfGVufDB8fHx8MTc2Mjk0ODc2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist portfolio",
+      "category": "Web"
+    },
+    {
+      "id": "branding3",
+      "description": "Sophisticated brand guide for a luxury hotel chain.",
+      "imageUrl": "https://images.unsplash.com/photo-1636639818651-d97365346a5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBicmFuZGluZ3xlbnwwfHx8fDE3NjMwNDMyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury branding",
+      "category": "Branding"
+    },
+    {
+      "id": "app3",
+      "description": "Onboarding screens for a productivity app, designed to be intuitive and engaging.",
+      "imageUrl": "https://images.unsplash.com/photo-1547411713-d8b9c8d1eaa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2JpbGUlMjBvbmJvYXJkaW5nfGVufDB8fHx8MTc2MzA0MzIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile onboarding",
+      "category": "Apps"
+    },
+    {
+      "id": "web4",
+      "description": "Landing page for a software-as-a-service product with clear calls-to-action.",
+      "imageUrl": "https://images.unsplash.com/photo-1510924014959-7e1849088bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYWFzJTIwbGFuZGluZ3BhZ2V8ZW58MHx8fHwxNzYzMDQzMjM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saas landingpage",
+      "category": "Web"
+    },
+    {
+      "id": "branding4",
+      "description": "Eco-friendly branding for a sustainable products company.",
+      "imageUrl": "https://images.unsplash.com/photo-1758708536099-9f46dc81fffc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlY28lMjBicmFuZGluZ3xlbnwwfHx8fDE3NjMwNDMyMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eco branding",
+      "category": "Branding"
+    },
+    {
+      "id": "app4",
+      "description": "Social media app concept with a unique story-sharing feature.",
+      "imageUrl": "https://images.unsplash.com/photo-1573152143286-0c422b4d2175?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NjI5NjQ1Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media",
+      "category": "Apps"
+    }
+  ]
 }
